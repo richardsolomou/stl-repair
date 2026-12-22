@@ -1,0 +1,11 @@
+minimumReleaseAge: 10080
+minimumReleaseAgeExclude:
+  - 'posthog-*'
+  - '@posthog/*'
+  - hog
+  - ras-stack
+allowBuilds:
+  core-js: false
+  esbuild: true
+  lefthook: true
+  workerd: true

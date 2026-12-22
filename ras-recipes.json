@@ -1,0 +1,90 @@
+{
+  "source": "https://github.com/richardsolomou/ras-stack",
+  "recipes": {
+    "ci": {
+      "version": 2,
+      "commit": "4f9a07621a202c3ddaf33453f216f5852728693f",
+      "files": {
+        ".github/dependabot.yml": ".github/dependabot.yml",
+        ".github/workflows/ci.yml": ".github/workflows/ci.yml"
+      },
+      "notes": []
+    },
+    "deploy-cloudflare": {
+      "version": 1,
+      "commit": "4f9a07621a202c3ddaf33453f216f5852728693f",
+      "files": {
+        "scripts/staticHeaders.ts": "scripts/staticHeaders.ts",
+        "wrangler.jsonc": "wrangler.jsonc"
+      },
+      "notes": []
+    },
+    "posthog-web": {
+      "version": 6,
+      "commit": "4f9a07621a202c3ddaf33453f216f5852728693f",
+      "files": {
+        "scripts/posthogSourceMaps.test.ts": "scripts/posthogSourceMaps.test.ts",
+        "scripts/posthogSourceMaps.ts": "scripts/posthogSourceMaps.ts",
+        "src/client/posthog.test.tsx": "src/client/posthog.test.tsx",
+        "src/client/posthog.tsx": "src/client/posthog.tsx",
+        "src/client/posthogOptions.test.ts": "src/client/posthogOptions.test.ts",
+        "src/client/posthogOptions.ts": "src/client/posthogOptions.ts",
+        "src/contracts/posthog.test.ts": "src/contracts/posthog.test.ts",
+        "src/contracts/posthog.ts": "src/contracts/posthog.ts",
+        "src/routes/t/$.ts": "src/routes/t/$.ts",
+        "src/server/posthogProxy.test.ts": "src/server/posthogProxy.test.ts",
+        "src/server/posthogProxy.ts": "src/server/posthogProxy.ts"
+      },
+      "notes": ["`defaultHost` is EU Cloud, where the ras.sh tools report."]
+    },
+    "start-app": {
+      "version": 3,
+      "commit": "4f9a07621a202c3ddaf33453f216f5852728693f",
+      "files": {
+        "src/client/chunkRecovery.test.ts": "src/client/chunkRecovery.test.ts",
+        "src/client/chunkRecovery.ts": "src/client/chunkRecovery.ts",
+        "src/client/queryClient.test.ts": "src/client/queryClient.test.ts",
+        "src/client/queryClient.ts": "src/client/queryClient.ts",
+        "src/router.tsx": "src/router.tsx",
+        "src/routes/__root.tsx": "src/routes/__root.tsx",
+        "src/routes/api/health.ts": "src/routes/api/health.ts",
+        "src/server/app.test.ts": "src/server/app.test.ts",
+        "src/server/app.ts": "src/server/app.ts",
+        "src/server/health.test.ts": "src/server/health.test.ts",
+        "src/server/health.ts": "src/server/health.ts",
+        "src/server/middleware.test.ts": "src/server/middleware.test.ts",
+        "src/server/middleware.ts": "src/server/middleware.ts",
+        "src/server/origins.test.ts": "src/server/origins.test.ts",
+        "src/server/origins.ts": "src/server/origins.ts",
+        "src/server/rpc.test.ts": "src/server/rpc.test.ts",
+        "src/server/rpc.ts": "src/server/rpc.ts",
+        "src/server/serverFunction.test.ts": "src/server/serverFunction.test.ts",
+        "src/server/serverFunction.ts": "src/server/serverFunction.ts",
+        "src/start.ts": "src/start.ts",
+        "src/styles.css": "src/styles.css",
+        "vite.config.ts": "vite.config.ts"
+      },
+      "notes": [
+        "`src/styles.css` also imports the Geist fonts and `@ras-sh/ui`'s styles and scans that package for classes, for the shared ras.sh tool look.",
+        "The root route adds SEO, font preload, and icon head tags and the dark `@ras-sh/ui` body classes, and the root route and router use the application's `DefaultCatchBoundary` and `NotFound`."
+      ]
+    },
+    "tooling": {
+      "version": 3,
+      "commit": "4f9a07621a202c3ddaf33453f216f5852728693f",
+      "files": {
+        ".gitignore": ".gitignore",
+        ".oxfmtrc.json": ".oxfmtrc.json",
+        ".oxlintrc.json": ".oxlintrc.json",
+        "AGENTS.md": "AGENTS.md",
+        "package.json": "package.json",
+        "pnpm-workspace.yaml": "pnpm-workspace.yaml",
+        "tsconfig.json": "tsconfig.json",
+        "vitest.config.ts": "vitest.config.ts"
+      },
+      "notes": [
+        "Adds a `fix` script and a lefthook pre-commit hook that runs it, like the sibling ras.sh tools, so `allowBuilds` also lists `lefthook: true`."
+      ]
+    }
+  }
+}
